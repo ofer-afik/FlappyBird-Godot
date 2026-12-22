@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bt1saqbe6ofhb"]
+
+[ext_resource type="Script" uid="uid://b1ik2k5t8qbd0" path="res://scenes/main.gd" id="1_o5qli"]
+
+[node name="Main" type="Node" unique_id=532691493]
+script = ExtResource("1_o5qli")
+menu_scene_file = "uid://dhnnq3m1firee"

@@ -1,0 +1,26 @@
+vars.d2-config.layout-engine: tala
+vars.d2-config.theme: 104
+vars.d2-config.sketch: true
+
+loading: Game Loading
+closing: Game Quitting
+
+global: Global States
+
+global.menu: Menu
+global.menu.main: Main Menu
+global.menu.shop: Shop Menu
+
+global.playing: Playing
+global.playing.wait: Waiting for Beginning
+global.playing.play: Playing
+
+global.playing.die: Game Over
+
+loading -> global.menu -> closing
+
+global.menu.main <-> global.menu.shop
+global.menu.main -> global.playing.wait
+global.playing.play -> global.playing.die -> global.menu.main
+
+global.playing.wait -> global.playing.play
